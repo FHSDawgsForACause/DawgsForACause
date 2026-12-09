@@ -1,0 +1,12 @@
+
+    <section class="section cta-section">
+      <div class="container cta-card reveal">
+        <div>
+          <p class="eyebrow">Make a child's day brighter</p>
+          <h2>Sponsor a child</h2>
+          <h2>Today.</h2>
+          <p>Help us make a difference in a child's life today.</p>
+        </div>
+        <a class="button button-primary" href="sponsor.html">See Sponsorships <span aria-hidden="true">→</span></a>
+      </div>
+    </section>

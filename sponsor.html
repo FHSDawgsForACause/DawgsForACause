@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore anonymous Dawgs for a Cause sponsorship tags and send a sponsorship inquiry.">
+  <title>Sponsor a Child | Dawgs for a Cause</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Dawgs for a Cause home">
+        <img
+          class="brand-logo"
+          src="images/Logo.png"
+          >
+        <span>Dawgs for a Cause</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#our-story">Our Purpose</a>
+        <a href="index.html#team">Meet the Team</a>
+        <a class="nav-cta active" href="sponsor.html">Sponsor a Child</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="sponsor-hero">
+      <div class="container sponsor-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Sponsor a child</p>
+          <h1>Help us in our fight to Ban Taylor Collins.</h1>
+          <p>Choose an anonymous sponsorship tag below, then use the form to tell our team how you would like to help.</p>
+          <a class="button button-primary" href="#child-tags">View available tags <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="photo-placeholder sponsor-hero-photo reveal" role="img" aria-label="Placeholder for a child-safe sponsorship photo">
+          <div class="placeholder-icon" aria-hidden="true">+</div>
+          <strong>&lt;Insert Photo Here&gt;</strong>
+          <small>rec, a good quality immage</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="child-tags" class="section tags-section">
+      <div class="container">
+        <div class="privacy-note reveal">
+          <span aria-hidden="true">♥</span>
+          <div><strong>Insert maybe some like confidentiality thing here</strong><p>Here too</p></div>
+        </div>
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Available sponsorship tags</p>
+          <h2>Pick a profile to support.</h2>
+          <p class="section-summary">Replace these example details with real stuff.</p>
+        </div>
+
+        <div class="tag-grid">
+          <article class="child-card reveal" data-child="Child Profile 01">
+            <div class="photo-placeholder child-photo"><strong>&lt;Insert photo&gt;</strong></div>
+            <div class="child-card-body">
+              <div class="child-card-heading"><span class="tag-number">Tag 01</span><span class="availability">Available</span></div>
+              <h3>Child Profile 01</h3>
+              <p>Loves 6-7 tuff stuff.</p>
+              <div class="interest-list"><span>Something</span><span>6-7</span><span>blob</span></div>
+              <button class="button button-small select-child" type="button">Choose this tag</button>
+            </div>
+          </article>
+
+          <article class="child-card reveal" data-child="Child Profile 02">
+            <div class="photo-placeholder child-photo"><strong>&lt;Insert Photo n&gt;</strong></div>
+            <div class="child-card-body">
+              <div class="child-card-heading"><span class="tag-number">Tag 02</span><span class="availability">Available</span></div>
+              <h3>Child Profile 02</h3>
+              <p>Enjoys sliming out and banning Taylor.</p>
+              <div class="interest-list"><span>Destroying</span><span>Obliterating</span><span>decimating</span></div>
+              <button class="button button-small select-child" type="button">Choose this tag</button>
+            </div>
+          </article>
+
+          <article class="child-card reveal" data-child="Child Profile 03">
+            <div class="photo-placeholder child-photo"><strong>&lt;Insert Photo&gt;</strong></div>
+            <div class="child-card-body">
+              <div class="child-card-heading"><span class="tag-number">Tag 03</span><span class="availability">Available</span></div>
+              <h3>Child Profile 03</h3>
+              <p>Likes phising and fishing.</p>
+              <div class="interest-list"><span>spear</span><span>MitM</span><span>Ddos</span></div>
+              <button class="button button-small select-child" type="button">Choose this tag</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sponsor-form" class="section form-section">
+      <div class="container form-layout">
+        <div class="form-intro reveal">
+          <p class="eyebrow">Start your sponsorship</p>
+          <h2>Tell us how you would like to help.</h2>
+          <p>Complete the form and hopefully anyone but taylor can help you</p>
+          <div class="logo-card form-logo-card">
+            <span class="logo-label">Organization logo</span>
+            <div class="logo-placeholder">&lt;Insert Crafting Smiles Logo Here&gt;</div>
+          </div>
+        </div>
+
+        <!-- To receive submissions, replace YOUR_FORM_ENDPOINT in script.js with your Formspree or organization form endpoint. -->
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="selected-tag-banner" data-selected-banner hidden>
+            Sponsoring: <strong data-selected-name></strong>
+            <button type="button" data-clear-selection aria-label="Clear selected child tag">×</button>
+          </div>
+          <div class="form-row">
+            <label>First name <span aria-hidden="true">*</span><input type="text" name="firstName" autocomplete="given-name" required></label>
+            <label>Last name <span aria-hidden="true">*</span><input type="text" name="lastName" autocomplete="family-name" required></label>
+          </div>
+          <label>Email address <span aria-hidden="true">*</span><input type="email" name="email" autocomplete="email" required></label>
+          <label>Sponsorship tag
+            <select name="childProfile" data-child-select>
+              <option value="">Choose a profile</option>
+              <option>Child Profile 01</option>
+              <option>Child Profile 02</option>
+              <option>Child Profile 03</option>
+              <option>Wherever support is most needed</option>
+            </select>
+          </label>
+          <label>How would you like to help? <span aria-hidden="true">*</span>
+            <select name="helpType" required>
+              <option value="">Select one</option>
+              <option>Ban Taylor</option>
+              <option>Ban Addi</option>
+              <option>Ban Claire</option>
+              <option>Ban Kyle</option>
+            </select>
+          </label>
+          <label>Message <textarea name="message" rows="5" placeholder="Share any questions or details for our team."></textarea></label>
+          <label class="checkbox-label"><input type="checkbox" name="consent" required><span>I agree that Dawgs for a Cause may contact me about this sponsorship inquiry. <span aria-hidden="true">*</span></span></label>
+          <p class="form-error" data-form-error role="alert"></p>
+          <button class="button button-primary submit-button" type="submit">Send sponsorship inquiry <span aria-hidden="true">→</span></button>
+          <p class="form-helper">bluh bluh</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html"><img
+          class="brand-logo"
+          src="images/Logo.png"
+          >
+          <span>Crafting <strong>Smiles</strong></span></a>
+        <p>slogan.</p>
+      </div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="index.html#team">Meet the Team</a><a href="#sponsor-form">Contact</a></div>
+      <p class="copyright">© <span data-current-year></span> Crafting Smiles</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
